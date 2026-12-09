@@ -1,0 +1,7 @@
+# 只写下限：锁死的老版本在新 Python 上装不上（例如 PyYAML 6.0.1 没有 3.13+ 的 wheel，要从源码编译）。
+# 用 Python 3.12 起步；升级依赖后跑一遍 pytest --collect-only 确认用例还能收集
+pytest>=9.0
+requests>=2.33.0
+pymysql>=1.1.1
+PyYAML>=6.0.1
+pytest-html>=4.0.2

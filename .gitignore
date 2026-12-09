@@ -1,0 +1,29 @@
+# ================= Python =================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+.mypy_cache/
+.ruff_cache/
+
+# ================= 真实配置（模板文件正常入库）=================
+# 环境配置：env_demo.yaml 是模板，env_test / env_pre / env_prod 是本地真实值
+config/env_*.yaml
+!config/env_demo.yaml
+# 登录账号：auth_data.example.yaml 是模板
+data/**/auth_data.yaml
+.env
+
+# ================= 运行产物 =================
+logs/
+*.log
+# pytest-html 报告（pytest.ini addopts 与 run.py 均写入 report/）
+report/
+
+# ================= IDE / 系统文件 =================
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
